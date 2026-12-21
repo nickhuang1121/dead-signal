@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="theme-color" content="#0c0e10">
+  <title>DEAD SIGNAL — M01 · First Contact</title>
+  <link rel="icon" href="./crest.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./tactics.css">
+</head>
+<body>
+  <main id="battle" aria-label="DEAD SIGNAL 回合制戰術任務">
+    <canvas id="world" aria-label="點選士兵、敵人或地面，拖曳平移，滾輪縮放，右鍵拖曳旋轉"></canvas>
+    <div id="shade"></div>
+    <div id="markers"></div>
+    <header>
+      <button id="mission" aria-label="任務目標和戰術地圖">
+        <img src="./crest.svg" alt="">
+        <span><strong>DEAD SIGNAL</strong><small>M01 <i></i> FIRST CONTACT</small></span>
+      </button>
+      <button id="order" title="開啟任務目標與戰術地圖"></button>
+    </header>
+    <button id="phase" title="戰鬥紀錄"><span><small>回合</small> <b id="turn">01</b></span><em id="side">我方行動</em></button>
+    <nav id="tools" aria-label="戰術工具">
+      <button id="map" title="戰術地圖 (M)" data-icon="map"></button>
+      <button id="log" title="戰鬥紀錄 (L)" data-icon="book"></button>
+      <button id="settings" title="任務設定" data-icon="settings"></button>
+    </nav>
+    <output id="stats" hidden></output>
+    <nav id="roster" aria-label="切換隊員"></nav>
+    <aside id="lens">
+      <button id="focus" title="角色聚焦 (F)" data-icon="focus"></button>
+      <button id="center" title="回到戰術視角 (Home)" data-icon="center"></button>
+    </aside>
+    <output id="toast" role="status" hidden></output>
+    <footer>
+      <button id="profile" title="選取角色資訊"></button>
+      <nav id="actions" aria-label="行動"></nav>
+      <button id="end" title="結束回合 (Enter)" data-icon="hourglass">結束回合</button>
+    </footer>
+    <section id="preview" aria-label="行動預覽" hidden></section>
+    <dialog id="popup" aria-labelledby="heading"></dialog>
+    <div id="loader" role="status">
+      <img src="./crest.svg" width="74" height="86" alt="">
+      <strong>DEAD SIGNAL</strong>
+      <small>M01　/　FIRST CONTACT</small>
+      <div></div><p>正在接入船艙訊號</p>
+    </div>
+  </main>
+  <script type="module" src="./src/tactics.js"></script>
+</body>
+</html>
